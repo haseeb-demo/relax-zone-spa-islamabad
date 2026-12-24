@@ -1,0 +1,224 @@
+{
+  "longitude": 73.07440799999999,
+  "input_id": "6a1218be-2337-465a-b9ed-01fe718fdbc4",
+  "link": "https://www.google.com/maps/place/Relax+Zone+Spa+Islamabad/data=!4m7!3m6!1s0xa6e46bc6be1fd4bd:0x86be1bbb6eb14c6c!8m2!3d33.6667499!4d73.074408!16s%2Fg%2F11wx8n1wdk!19sChIJvdQfvsZr5KYRbEyxbrsbvoY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "9709228338487315564",
+  "title": "Relax Zone Spa Islamabad",
+  "categories": [
+    "Massage spa",
+    "Erotic massage",
+    "Foot massage parlor",
+    "Massage school",
+    "Massage therapist"
+  ],
+  "category": "Massage spa",
+  "address": "near Habibi restaurant, I-8 Markaz I 8/4 I-8, Islamabad, 44790, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Monday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Saturday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Sunday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Thursday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Tuesday": [
+      "11:30 AM–11:30 PM"
+    ],
+    "Wednesday": [
+      "11:30 AM–11:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 325 5563331",
+  "plus_code": "M38F+MQ Islamabad, Pakistan",
+  "review_count": 14,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 14
+  },
+  "latitude": 33.6667499,
+  "longtitude": 73.07440799999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0xa6e46bc6be1fd4bd:0x86be1bbb6eb14c6c",
+  "street_view_url": "",
+  "place_id": "ChIJvdQfvsZr5KYRbEyxbrsbvoY",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "115331433851802960890",
+    "name": "Relax Zone Spa Islamabad (Owner)",
+    "link": "https://www.google.com/maps/contrib/115331433851802960890"
+  },
+  "complete_address": {
+    "borough": "I-8 Markaz I 8/4 I-8",
+    "street": "near Habibi restaurant",
+    "city": "Islamabad",
+    "postal_code": "44790",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Assistive hearing loop",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible seating",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Junaid Masood",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJr9Yoh-c1XOsVvsZG23gAWcjsM6-sE5tMKWLmXXRonNO66IQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good l looking Young stuff and good environment",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2anVid3pnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/109873791686004692997/reviews?hl=en-US",
+      "posted_at_unix_micros": 1734700779338924,
+      "updated_at_unix_micros": 1734700779338924,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good l looking Young stuff and good environment",
+      "text_translated": "",
+      "reply_text_original": "Thanks sir",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1734701873000000,
+      "reply_updated_at_unix_micros": 1734701873000000,
+      "published_at": "2024-12-20T13:19:39.338924Z"
+    },
+    {
+      "Name": "Raza Imran",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKrM7qhbp5ElXF4azxWwPTxpeAo4IiEKN-UAHIgnORoFEMR3w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Nice staff with neat and clean environment",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2MGFuSDJRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113079105408391643850/reviews?hl=en-US",
+      "posted_at_unix_micros": 1734777430555113,
+      "updated_at_unix_micros": 1734777433735380,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Nice staff with neat and clean environment",
+      "text_translated": "",
+      "reply_text_original": "Thanks sir",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1734778062000000,
+      "reply_updated_at_unix_micros": 1734778062000000,
+      "published_at": "2024-12-21T10:37:10.555113Z"
+    },
+    {
+      "Name": "Temeer Rosleen",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKymACeJhBDlY195o2kjD4b2fELXDvtykKGVu30QZaeMTIB-w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very good experience 100 recommended",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2enY3THVBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103724341316432898055/reviews?hl=en-US",
+      "posted_at_unix_micros": 1734706399299408,
+      "updated_at_unix_micros": 1734706399299408,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very good experience 100 recommended",
+      "text_translated": "",
+      "reply_text_original": "Thanks sir ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1734707642000000,
+      "reply_updated_at_unix_micros": 1734707642000000,
+      "published_at": "2024-12-20T14:53:19.299408Z"
+    },
+    {
+      "Name": "Akram Nazir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJr7IAV_cfH1qbE4iOwHO47KZhRbcL89XdoBqaVnJXvwHAasA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent services",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2eF9xQWZ3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/109123207286294309380/reviews?hl=en-US",
+      "posted_at_unix_micros": 1735058071926339,
+      "updated_at_unix_micros": 1735058071926339,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent services",
+      "text_translated": "",
+      "reply_text_original": "Thanks ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1735059819000000,
+      "reply_updated_at_unix_micros": 1735059819000000,
+      "published_at": "2024-12-24T16:34:31.926339Z"
+    },
+    {
+      "Name": "Unique",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIm7EW4MXvsu_LfR4QfPcB4vztfZHzKyI_enImeYr_QxKWr9w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good services",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmNGRfQ1hnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107883915975179903982/reviews?hl=en-US",
+      "posted_at_unix_micros": 1736248341602881,
+      "updated_at_unix_micros": 1736248341602881,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good services",
+      "text_translated": "",
+      "published_at": "2025-01-07T11:12:21.602881Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
